@@ -1,0 +1,39 @@
+{
+  "name": "DailyActivity",
+  "type": "object",
+  "properties": {
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "The date of this activity"
+    },
+    "distance_traveled": {
+      "type": "number",
+      "default": 0,
+      "description": "Total distance traveled in miles"
+    },
+    "daily_currency_earned": {
+      "type": "number",
+      "default": 0,
+      "description": "Daily currency earned today"
+    },
+    "daily_currency_spent": {
+      "type": "number",
+      "default": 0,
+      "description": "Daily currency spent today"
+    },
+    "converted_to_legacy": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether daily currency has been converted to legacy"
+    },
+    "screentime_purchased": {
+      "type": "number",
+      "default": 0,
+      "description": "Minutes of screentime purchased today"
+    }
+  },
+  "required": [
+    "date"
+  ]
+}

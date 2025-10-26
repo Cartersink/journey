@@ -1,0 +1,29 @@
+{
+  "name": "UserBadge",
+  "type": "object",
+  "properties": {
+    "badge_id": {
+      "type": "string",
+      "description": "Reference to Badge entity"
+    },
+    "badge_name": {
+      "type": "string",
+      "description": "Name of the badge earned"
+    },
+    "badge_icon": {
+      "type": "string",
+      "description": "Icon of the badge"
+    },
+    "earned_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the badge was earned"
+    }
+  },
+  "required": [
+    "badge_id",
+    "badge_name",
+    "badge_icon",
+    "earned_date"
+  ]
+}

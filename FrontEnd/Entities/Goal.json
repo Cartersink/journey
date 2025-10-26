@@ -1,0 +1,37 @@
+{
+  "name": "Goal",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Goal title"
+    },
+    "target_distance": {
+      "type": "number",
+      "description": "Target distance in miles"
+    },
+    "current_progress": {
+      "type": "number",
+      "default": 0,
+      "description": "Current progress in miles"
+    },
+    "deadline": {
+      "type": "string",
+      "format": "date",
+      "description": "Goal deadline"
+    },
+    "completed": {
+      "type": "boolean",
+      "default": false
+    },
+    "reward_currency": {
+      "type": "number",
+      "description": "Bonus currency for completing goal"
+    }
+  },
+  "required": [
+    "title",
+    "target_distance",
+    "deadline"
+  ]
+}

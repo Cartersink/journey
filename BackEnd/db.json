@@ -1,0 +1,13 @@
+{
+  "screentime_remaining": 29,
+  "legacy_currency": 1250,
+  "user_badges": [
+    {
+      "id": "ub1",
+      "badge_id": "b1",
+      "badge_name": "5K Finisher",
+      "badge_icon": "\ud83c\udfc3",
+      "earned_date": "2025-10-24"
+    }
+  ]
+}
